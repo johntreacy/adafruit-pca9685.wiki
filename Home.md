@@ -1,6 +1,6 @@
 Welcome to the adafruit-pca9685 wiki!
 
-This project was initially created so that I could learn more about creating a node module, at the same time playing with the Adafruit PCA9685 board, and socket.io. 
+This project was initially created so that I could learn more about creating a node module, at the same time playing with the Adafruit PCA9685 board, and socket.io (see the demo). 
 
 Since it started in early 2014, the original target platform was early raspberry pis with early versions of node.
 
